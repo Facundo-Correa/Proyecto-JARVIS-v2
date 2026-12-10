@@ -13,11 +13,17 @@
     <link rel="manifest" href="/Proyecto-JARVIS-v2/manifest.webmanifest">
     <link rel="apple-touch-icon" href="/Proyecto-JARVIS-v2/apple-touch-icon.png">
     <meta name="theme-color" content="#0b1120">
+    <!-- iPhone: la barra de arriba (hora, batería) queda transparente sobre el fondo de Jarvis.
+         iOS no deja ocultarla del todo en una app instalada desde la web. -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Jarvis">
     <!-- <link rel="icon" type="image/svg+xml" href="/vite.svg" /> -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>J.A.R.V.I.S</title>
-    <script type="module" crossorigin src="/Proyecto-JARVIS-v2/assets/index-d75fdc30.js"></script>
-    <link rel="stylesheet" href="/Proyecto-JARVIS-v2/assets/index-b5ec9e14.css">
+    <script type="module" crossorigin src="/Proyecto-JARVIS-v2/assets/index-b18a09b9.js"></script>
+    <link rel="stylesheet" href="/Proyecto-JARVIS-v2/assets/index-becdf02c.css">
   </head>
   <body class="bg-black">
     <!-- Video de fondo desactivado por ahora (generaba lag). Para reactivarlo, descomentar este bloque. -->
